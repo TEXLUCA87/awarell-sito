@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awarell — Benessere consapevole</title>
+<meta name="description" content="Awarell: prodotti e soluzioni per il benessere quotidiano, spiegati con chiarezza. Sito in allestimento.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4a6b57">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Awarell — Benessere consapevole">
+<meta property="og:description" content="Prodotti e soluzioni per il benessere quotidiano, spiegati con chiarezza. Sito in allestimento.">
+<meta property="og:image" content="assets/poster.jpg">
+<link rel="icon" type="image/png" href="assets/logo-light.png">
+<style>
+  :root{
+    --primary:#4a6b57; --primary-hover:#365040; --gold:#c9a961; --gold-text:#8a6d2b;
+    --bg:#f8f6f1; --surface:#ffffff; --surface-alt:#f3f0e8; --border:#e0dcd1;
+    --text:#1a1a1a; --muted:#595959; --dark:#141e19; --radius:14px;
+    --font-display:"Liberation Serif","Times New Roman",Georgia,serif;
+    --font-body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:var(--primary)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .site-header{padding:12px 0;border-bottom:1px solid var(--border);background:var(--surface)}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .brand-logo{height:60px;width:auto}
+  .pill{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-text);background:rgba(201,169,97,.16);border:1px solid rgba(201,169,97,.45);padding:6px 12px;border-radius:999px}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex-shrink:0}
+  .hero{padding:clamp(36px,6vw,64px) 0 8px;text-align:center}
+  .eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--gold-text);font-weight:700;margin-bottom:14px}
+  h1{font-family:var(--font-display);font-size:clamp(30px,5vw,50px);line-height:1.14;margin:0 0 16px;font-weight:700;letter-spacing:-.01em}
+  .lead{font-size:clamp(16px,2vw,19px);color:var(--muted);max-width:620px;margin:0 auto 8px}
+  .rule{width:64px;height:2px;background:var(--gold);margin:26px auto 0}
+  .video-section{padding:clamp(28px,5vw,44px) 0}
+  .digital-title{font-family:var(--font-display);font-size:clamp(24px,3.4vw,34px);line-height:1.2;text-align:center;margin:0 auto 14px;max-width:700px}
+  .digital-eyebrow{text-align:center;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--gold-text);font-weight:700;margin-bottom:10px}
+  .intro-digital{max-width:700px;margin:0 auto 26px;text-align:center;font-size:clamp(16px,2vw,18px);line-height:1.6;color:var(--text)}
+  .rivoluzione{max-width:700px;margin:0 auto 26px;text-align:center;font-family:var(--font-display);font-size:clamp(18px,2.4vw,22px);line-height:1.45;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:18px 8px}
+  .rivoluzione span{display:block;font-family:var(--font-body);font-size:clamp(14px,1.8vw,16px);color:var(--muted);margin-top:8px}
+  .intro-digital strong{font-weight:600}
+  .video-frame{background:var(--dark);border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(20,30,25,.18);display:flex;align-items:center;justify-content:center;max-width:860px;margin:0 auto}
+  .video-frame video{display:block;width:100%;height:auto;max-height:72vh;background:var(--dark)}
+  .video-caption{text-align:center;font-size:13px;color:var(--muted);margin:14px auto 0;max-width:560px}
+  .about{padding:clamp(20px,4vw,36px) 0}
+  .about-inner{max-width:680px;margin:0 auto}
+  .about p{font-size:clamp(15px,1.8vw,17px);color:var(--muted);margin:0 0 18px}
+  .about p strong{color:var(--text);font-weight:600}
+  .points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:clamp(16px,3vw,28px) 20px clamp(32px,5vw,48px);max-width:1080px;margin:0 auto}
+  .point{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
+  .point h2{font-family:var(--font-display);font-size:18px;margin:0 0 8px}
+  .point p{font-size:14px;color:var(--muted);margin:0}
+  .point .mark{width:26px;height:2px;background:var(--gold);margin-bottom:14px}
+  .contact{background:var(--surface-alt);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:clamp(36px,6vw,56px) 0}
+  .contact-inner{max-width:560px;margin:0 auto;text-align:center}
+  .contact h2{font-family:var(--font-display);font-size:clamp(22px,3vw,28px);margin:0 0 10px}
+  .contact p{color:var(--muted);font-size:15px;margin:0 0 22px}
+  .form-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .form-row input{flex:1 1 240px;min-width:0;padding:12px 14px;font-size:15px;font-family:inherit;color:var(--text);background:var(--surface);border:1px solid #7a8c81;border-radius:8px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;font-size:15px;font-weight:600;font-family:inherit;border-radius:8px;border:1px solid transparent;cursor:pointer;text-decoration:none;transition:background 150ms ease}
+  .btn-primary{background:var(--primary);color:#fff}
+  .btn-primary:hover{background:var(--primary-hover)}
+  .form-note{font-size:12px;color:var(--muted);margin:14px 0 0}
+  .direct{margin-top:18px;font-size:14px}
+  .site-footer{padding:32px 0 44px;font-size:13px;color:var(--muted)}
+  .footer-inner{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+  .footer-links{display:flex;flex-wrap:wrap;gap:16px}
+  .disclaimer{margin-top:18px;font-size:12px;line-height:1.5;color:var(--muted);border-left:3px solid var(--gold);padding-left:14px;max-width:640px}
+  @media (max-width:760px){
+    .points{grid-template-columns:1fr}
+    .header-inner{justify-content:center;text-align:center}
+    .form-row .btn{width:100%}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <img src="assets/logo-light.png" alt="Awarell — Benessere consapevole" class="brand-logo">
+    <span class="pill"><span class="dot" aria-hidden="true"></span>Sito in allestimento</span>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Benessere consapevole</div>
+      <h1>Stiamo preparando qualcosa di semplice:<br>il benessere spiegato bene.</h1>
+      <p class="lead">Prodotti e soluzioni per la vita quotidiana, raccontati senza giri di parole.</p>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="video-section" aria-label="Video di presentazione">
+    <div class="wrap">
+      <div class="digital-eyebrow">Consulenza digitale</div>
+      <h2 class="digital-title">Progettiamo il tuo digitale</h2>
+      <p class="intro-digital">Usiamo <strong>strumenti professionali custom</strong>, prodotti direttamente da noi e disponibili anche per il nostro team vendite. Ci occupiamo inoltre di <strong>progettazione e digital innovation</strong>: se vuoi una consulenza sul mondo digitale, siamo altamente specializzati anche in questo.</p>
+      <p class="rivoluzione">Sta arrivando una rivoluzione storica, che cambierà il mondo come lo conosciamo. Vuoi restare indietro?
+        <span>Con l'AI engineering portiamo l'intelligenza artificiale nei tuoi processi digitali: soluzioni concrete, costruite su misura.</span></p>
+      <div class="video-frame">
+        <video id="promo-video" controls playsinline preload="metadata" poster="assets/poster.jpg" aria-label="Video di presentazione Awarell">
+          <source src="assets/video.mp4" type="video/mp4">
+          Il tuo browser non supporta la riproduzione video.
+          Puoi <a href="assets/video.mp4">scaricare il video qui</a>.
+        </video>
+      </div>
+      <p class="video-caption">Meno di un minuto per capire di cosa ci occupiamo.</p>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="wrap about-inner">
+      <p><strong>Awarell</strong> nasce da un'idea semplice: mettere ordine nel mondo del benessere quotidiano. Spieghiamo le soluzioni di partner conosciuti con un linguaggio chiaro e ti aiutiamo a capire di cosa si tratta.</p>
+      <p>Nessuna promessa straordinaria, nessuna fretta: solo informazioni comprensibili e una persona con cui parlare. Il sito completo sta prendendo forma e arriverà presto.</p>
+    </div>
+  </section>
+
+  <section class="points" aria-label="I nostri principi">
+    <article class="point">
+      <div class="mark" aria-hidden="true"></div>
+      <h2>Selezione</h2>
+      <p>Poche proposte, presentate con cura e senza fretta.</p>
+    </article>
+    <article class="point">
+      <div class="mark" aria-hidden="true"></div>
+      <h2>Chiarezza</h2>
+      <p>Parliamo di abitudini quotidiane. Le informazioni sono orientative e comprensibili.</p>
+    </article>
+    <article class="point">
+      <div class="mark" aria-hidden="true"></div>
+      <h2>Riservatezza</h2>
+      <p>Usiamo i tuoi dati solo per risponderti, nel rispetto del GDPR.</p>
+    </article>
+  </section>
+
+  <section class="contact">
+    <div class="wrap contact-inner">
+      <h2>Vuoi saperne di più prima degli altri?</h2>
+      <p>Lasciaci la tua email: ti scriviamo appena il sito è pronto.</p>
+
+      <form id="contatto-form" novalidate>
+        <div class="form-row">
+          <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">La tua email</label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="La tua email" required>
+          <button type="submit" class="btn btn-primary" id="invia">Avvisami</button>
+        </div>
+        <p class="form-note">Si apre il tuo programma di posta con il messaggio già pronto: questa pagina non salva alcun dato. Scrivendoci, i tuoi dati saranno trattati come descritto nell'<a href="privacy/">informativa privacy</a>.</p>
+      </form>
+
+      <p class="direct">Oppure scrivici direttamente: <a href="mailto:consulenza@awarell.shop">consulenza@awarell.shop</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-inner">
+      <span>© 2026 Awarell — awarell.shop</span>
+      <nav class="footer-links" aria-label="Link di servizio">
+        <a href="privacy/">Privacy</a>
+        <a href="mailto:consulenza@awarell.shop">Contatti</a>
+      </nav>
+    </div>
+    <p class="disclaimer">Le informazioni presenti su questa pagina hanno finalità orientative e riguardano il benessere quotidiano: non costituiscono consulenza medica e non sostituiscono il parere di un professionista sanitario.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("contatto-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var campo = document.getElementById("email");
+    var email = campo.value.trim();
+    if (!email || email.indexOf("@") === -1) {
+      campo.focus();
+      campo.setAttribute("aria-invalid", "true");
+      return;
+    }
+    campo.removeAttribute("aria-invalid");
+    var oggetto = encodeURIComponent("Awarell — voglio essere avvisato");
+    var corpo = encodeURIComponent("Ciao, vorrei essere avvisato quando il sito Awarell sarà online.\n\nLa mia email: " + email);
+    window.location.href = "mailto:consulenza@awarell.shop?subject=" + oggetto + "&body=" + corpo;
+  });
+</script>
+</body>
+</html>

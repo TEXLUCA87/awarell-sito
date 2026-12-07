@@ -1,0 +1,4 @@
+Pagina provvisoria Awarell - contenuto da caricare nella root del sito (public_html / httpdocs / www):
+index.html, privacy/, assets/, .htaccess
+Da verificare prima di pubblicare: dati titolare in privacy/index.html (segnaposto evidenziati).
+Il .htaccess funziona solo su hosting Apache; su altri hosting si ignora.
